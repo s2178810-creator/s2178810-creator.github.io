@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Samar Essam Elsayed — Full Stack Web Developer</title>
+<meta name="description" content="Full stack web developer in Benha, Egypt. Complete applications: MySQL schema, PHP backend and the interface. MONGEZ, Bayan, NOVA, Aurum Motors, Luna's Kitchen." />
+<meta name="theme-color" content="#07040F" />
+<link rel="preload" href="assets/fonts/anton-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="css/style.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307040F'/%3E%3Ctext x='32' y='43' font-family='Arial Black,Arial' font-size='26' font-weight='900' fill='%23C9A6FF' text-anchor='middle'%3ESE%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="css/v5.css" />
+</head>
+<body>
+
+<div class="loader" id="loader">
+  <div class="loader__inner">
+    <div class="loader__mark">SE</div>
+    <div class="loader__bar"><i id="loaderBar"></i></div>
+    <div class="loader__num mono"><span id="loaderNum">0</span><em>%</em></div>
+  </div>
+  <div class="loader__curtain"></div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="scrim" aria-hidden="true"></div>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#top" data-cursor="link">
+    <span class="nav__mono">SE</span>
+    <span class="nav__name mono">Samar Essam</span>
+    <span class="nav__role mono">full stack developer</span>
+  </a>
+  <nav class="nav__links mono">
+    <a href="#services" data-cursor="link"><span><i>01</i> Services</span></a>
+    <a href="#work" data-cursor="link"><span><i>02</i> Work</span></a>
+    <a href="#stack" data-cursor="link"><span><i>03</i> Stack</span></a>
+    <a href="#road" data-cursor="link"><span><i>04</i> Road</span></a>
+    <a href="#contact" data-cursor="link"><span><i>05</i> Contact</span></a>
+  </nav>
+  <div class="nav__side mono">
+    <span class="nav__clock" id="clock">--:--:--</span>
+    <span class="nav__tz">cairo</span>
+  </div>
+  <a class="nav__cta mono" href="#contact" data-cursor="link"><i class="dot"></i><span>Available for work</span></a>
+  <div class="nav__progress"><i id="progressBar"></i></div>
+</header>
+
+<aside class="rail mono" aria-label="sections">
+  <a href="#hero" data-ch="hero"><i></i><span>top</span></a>
+  <a href="#services" data-ch="services"><i></i><span>services</span></a>
+  <a href="#work" data-ch="work"><i></i><span>work</span></a>
+  <a href="#stack" data-ch="stack"><i></i><span>stack</span></a>
+  <a href="#road" data-ch="road"><i></i><span>road</span></a>
+  <a href="#plist" data-ch="plist"><i></i><span>list</span></a>
+  <a href="#contact" data-ch="contact"><i></i><span>contact</span></a>
+</aside>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="hero__ticks" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+    <div class="wrap hero__inner">
+      <div class="hero__top">
+        <p class="hero__kicker mono" data-reveal><i class="dot"></i> portfolio — 2026</p>
+        <p class="hero__coord mono" data-reveal>benha, egypt · 30.4667° n / 31.1837° e</p>
+      </div>
+
+      <div class="hero__main">
+        <div class="hero__type">
+          <p class="hero__sig" data-reveal>Samar Essam</p>
+          <h1 class="hero__title" data-split>SAMAR</h1>
+          <h1 class="hero__title hero__title--2" data-split>ESSAM</h1>
+          <h1 class="hero__title hero__title--ghost" data-split>ELSAYED</h1>
+          <p class="hero__lede" data-reveal>I build complete web applications — the MySQL schema,
+            the PHP backend and the interface that sits on top of them.</p>
+          <div class="hero__now mono" data-reveal>
+            <span><i>now</i> NTI Creativa — full stack PHP</span>
+            <span><i>next</i> GDGoC Benha — back-end track</span>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <span class="hero__tag mono" data-reveal>01 / selected work</span>
+          <div class="hero__panel" id="heroPanel">
+            <div class="browser">
+              <span class="browser__bar"><i></i><i></i><i></i><em class="mono">mongez.42web.io</em></span>
+              <img src="assets/mongez.png" alt="MONGEZ home page" />
+            </div>
+          </div>
+          <p class="hero__caption mono" data-reveal>MONGEZ — booking platform, 24 services, live</p>
+        </div>
+      </div>
+
+      <dl class="hero__facts" data-reveal>
+        <div><dt class="mono">role</dt><dd>Full stack developer</dd></div>
+        <div><dt class="mono">core</dt><dd>PHP · MySQL · React</dd></div>
+        <div><dt class="mono">studying</dt><dd>Geography &amp; GIS, Benha University</dd></div>
+        <div><dt class="mono">status</dt><dd><i class="dot"></i> Open to work</dd></div>
+      </dl>
+
+      <div class="hero__foot mono" data-reveal>
+        <a class="scrollcue" href="#services" data-cursor="link"><span class="scrollcue__line"><i></i></span> scroll</a>
+        <span class="hero__footmid">05 projects · 03 live sites · 41 tables across them</span>
+        <ul class="hero__social">
+          <li><a href="https://github.com/s2178810-creator" target="_blank" rel="noopener" data-cursor="link">GitHub ↗</a></li>
+          <li><a href="https://linkedin.com/in/samar-essam-543b52421" target="_blank" rel="noopener" data-cursor="link">LinkedIn ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="hero__glow" aria-hidden="true"></div>
+  </section>
+
+  <!-- ============ 01 SERVICES ============ -->
+  <section class="chapter sec" id="services">
+    <div class="wrap">
+      <header class="sec__head" data-reveal>
+        <div class="sec__left">
+          <span class="mono sec__num">01</span>
+          <span class="mono sec__label">what i do</span>
+        </div>
+        <h2 class="display sec__title">SERVICES<span class="slash">/</span></h2>
+        <div class="sec__right mono">03 disciplines · 01 developer</div>
+      </header>
+      <div class="sec__rule" data-reveal><i></i></div>
+<span class="ghost" aria-hidden="true">01</span>      <div class="svc">
+        <article class="svc__row" data-reveal>
+          <span class="mono svc__n">(01)</span>
+          <div class="svc__head">
+            <h3>Full stack development</h3>
+            <span class="mono svc__meta">schema → backend → interface</span>
+          </div>
+          <p class="svc__body">Complete applications, not single pages: the MySQL schema, the PHP backend and the interface. MONGEZ runs 24 services on a six-step booking flow with three dashboards; Bayan runs 22 pages on a 17-table schema with roles and an audit log.</p>
+          <ul class="svc__tags mono"><li>PHP 8</li><li>MySQL</li><li>PDO</li><li>Node.js</li><li>React</li><li>TypeScript</li></ul>
+        </article>
+        <article class="svc__row" data-reveal>
+          <span class="mono svc__n">(02)</span>
+          <div class="svc__head">
+            <h3>Arabic-first interfaces</h3>
+            <span class="mono svc__meta">rtl layout · bilingual · theming</span>
+          </div>
+          <p class="svc__body">Arabic as the default, not a translation layer. Full right-to-left layout, Arabic type, an English switch where a site needs one, and light and dark themes on top.</p>
+          <ul class="svc__tags mono"><li>RTL</li><li>Bilingual</li><li>Tailwind</li><li>Bootstrap 5</li><li>Responsive</li></ul>
+        </article>
+        <article class="svc__row" data-reveal>
+          <span class="mono svc__n">(03)</span>
+          <div class="svc__head">
+            <h3>Motion and 3D</h3>
+            <span class="mono svc__meta">three.js · gsap · webgl</span>
+          </div>
+          <p class="svc__body">Interfaces that move. Three.js scenes, scroll choreography and animation built by hand — including this page, which is HTML, CSS, Three.js and GSAP.</p>
+          <ul class="svc__tags mono"><li>Three.js</li><li>GSAP</li><li>CSS animation</li><li>WebGL</li></ul>
+        </article>
+      </div>
+      <div class="sec__foot mono" data-reveal>
+        <span>every project below is hand-built, database first</span>
+        <span>scroll ↓</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track mono" id="marquee">
+      <span>freelance</span><em>✦</em><span>database first</span><em>✦</em><span>react</span><em>✦</em>
+      <span>php &amp; mysql</span><em>✦</em><span>git</span><em>✦</em><span>three.js</span><em>✦</em>
+      <span>full stack</span><em>✦</em><span>benha, egypt</span><em>✦</em>
+    </div>
+  </div>
+
+  <!-- ============ 02 WORK ============ -->
+  <section class="chapter work" id="work">
+    <div class="wrap work__intro">
+      <div class="work__introTop mono" data-reveal><span>02 — the work</span><span>five builds · three live</span></div>
+      <h2 class="display work__title" data-reveal>SELECTED<br />PROJECTS<span class="count">( 5 )</span></h2>
+      <div class="work__introFoot mono" data-reveal><span>each one shipped end to end</span><span>01 → 05</span></div>
+    </div>
+
+    <div class="reel" id="reel">
+      <article class="shot" data-shot>
+        <div class="shot__inner wrap">
+          <div class="shot__bar mono">
+            <span class="shot__idx">01 / 05</span>
+            <span class="shot__name">MONGEZ</span>
+            <span class="shot__stack">PHP · MySQL · PDO · Bootstrap 5</span>
+            <span class="shot__status"><i class="dot"></i>live</span>
+          </div>
+          <div class="shot__grid">
+            <div class="shot__num">01.</div>
+            <div class="shot__main">
+              <div class="shot__frame"><img src="assets/mongez.png" alt="MONGEZ home page" /></div>
+              <div class="shot__copy">
+                <p class="shot__desc">Home maintenance booking platform. Customers browse 24 services and book a technician through a six-step flow; technicians and admins work from their own dashboards. One model file per table, pages connected through PDO.</p>
+                <div class="shot__links mono"><a href="https://mongez.42web.io" target="_blank" rel="noopener" data-cursor="link">live site ↗</a><a href="https://github.com/s2178810-creator/mongez" target="_blank" rel="noopener" data-cursor="link">code ↗</a></div>
+                <span class="shot__note mono">NTI Creativa graduation project</span>
+              </div>
+            </div>
+            <dl class="shot__specs mono">
+              <div><dt>type</dt><dd>home maintenance booking platform</dd></div>
+              <div><dt>built with</dt><dd>PHP · MySQL · PDO · Bootstrap 5</dd></div>
+              <div><dt>status</dt><dd>live</dd></div>
+              <div><dt>index</dt><dd>01 of 05</dd></div>
+            </dl>
+            <div class="shot__side mono">
+              <span>home maintenance booking platform</span>
+              <span>01 / 05</span>
+            </div>
+          </div>
+          <div class="shot__foot mono">
+            <span>next — BAYAN</span>
+            <span class="shot__footmid">scroll for the next build ↓</span>
+            <span>01 / 05</span>
+          </div>
+          <span class="tick tick--tl"></span><span class="tick tick--tr"></span><span class="tick tick--bl"></span><span class="tick tick--br"></span>
+        </div>
+      </article>
+      <article class="shot" data-shot>
+        <div class="shot__inner wrap">
+          <div class="shot__bar mono">
+            <span class="shot__idx">02 / 05</span>
+            <span class="shot__name">BAYAN</span>
+            <span class="shot__stack">PHP 8 · MySQL · PDO · Google OAuth</span>
+            <span class="shot__status"><i class="dot"></i>live</span>
+          </div>
+          <div class="shot__grid">
+            <div class="shot__num">02.</div>
+            <div class="shot__main">
+              <div class="shot__frame"><img src="assets/bayan.png" alt="Bayan supply-chain dashboard" /></div>
+              <div class="shot__copy">
+                <p class="shot__desc">Supply-chain workspace: 22 pages on a 17-table schema. Stock across warehouses, purchase orders and transfers, sales with printable invoices, three roles, reCAPTCHA, an activity log, and a bilingual interface with light and dark themes.</p>
+                <div class="shot__links mono"><a href="https://bayan.42web.io" target="_blank" rel="noopener" data-cursor="link">live site ↗</a><a href="https://github.com/s2178810-creator/bayan" target="_blank" rel="noopener" data-cursor="link">code ↗</a></div>
+                <span class="shot__note mono">SupplyChainPro</span>
+              </div>
+            </div>
+            <dl class="shot__specs mono">
+              <div><dt>type</dt><dd>supply-chain workspace</dd></div>
+              <div><dt>built with</dt><dd>PHP 8 · MySQL · PDO · Google OAuth</dd></div>
+              <div><dt>status</dt><dd>live</dd></div>
+              <div><dt>index</dt><dd>02 of 05</dd></div>
+            </dl>
+            <div class="shot__side mono">
+              <span>supply-chain workspace</span>
+              <span>02 / 05</span>
+            </div>
+          </div>
+          <div class="shot__foot mono">
+            <span>next — NOVA</span>
+            <span class="shot__footmid">scroll for the next build ↓</span>
+            <span>02 / 05</span>
+          </div>
+          <span class="tick tick--tl"></span><span class="tick tick--tr"></span><span class="tick tick--bl"></span><span class="tick tick--br"></span>
+        </div>
+      </article>
+      <article class="shot" data-shot>
+        <div class="shot__inner wrap">
+          <div class="shot__bar mono">
+            <span class="shot__idx">03 / 05</span>
+            <span class="shot__name">NOVA</span>
+            <span class="shot__stack">React · TypeScript · Node.js · Gemini API · Three.js · Firebase</span>
+            <span class="shot__status"><i class="dot"></i>in development</span>
+          </div>
+          <div class="shot__grid">
+            <div class="shot__num">03.</div>
+            <div class="shot__main">
+              <div class="shot__frame"><img src="assets/nova.png" alt="NOVA AI productivity platform" /></div>
+              <div class="shot__copy">
+                <p class="shot__desc">AI productivity workspace: task management and daily planning, an AI assistant, habits, goals, expenses and interactive analytics, with accounts and a responsive 3D interface.</p>
+                <div class="shot__links mono"><a href="https://nova-studio-6373.ai.studio" target="_blank" rel="noopener" data-cursor="link">preview ↗</a></div>
+                <span class="shot__note mono">Egypt Digital Ambassadors AI course project</span>
+              </div>
+            </div>
+            <dl class="shot__specs mono">
+              <div><dt>type</dt><dd>AI productivity platform</dd></div>
+              <div><dt>built with</dt><dd>React · TypeScript · Node.js · Gemini API · Three.js · Firebase</dd></div>
+              <div><dt>status</dt><dd>in development</dd></div>
+              <div><dt>index</dt><dd>03 of 05</dd></div>
+            </dl>
+            <div class="shot__side mono">
+              <span>AI productivity platform</span>
+              <span>03 / 05</span>
+            </div>
+          </div>
+          <div class="shot__foot mono">
+            <span>next — AURUM MOTORS</span>
+            <span class="shot__footmid">scroll for the next build ↓</span>
+            <span>03 / 05</span>
+          </div>
+          <span class="tick tick--tl"></span><span class="tick tick--tr"></span><span class="tick tick--bl"></span><span class="tick tick--br"></span>
+        </div>
+      </article>
+      <article class="shot" data-shot>
+        <div class="shot__inner wrap">
+          <div class="shot__bar mono">
+            <span class="shot__idx">04 / 05</span>
+            <span class="shot__name">AURUM MOTORS</span>
+            <span class="shot__stack">PHP · MySQL · Bootstrap 5</span>
+            <span class="shot__status"><i class="dot"></i>code</span>
+          </div>
+          <div class="shot__grid">
+            <div class="shot__num">04.</div>
+            <div class="shot__main">
+              <div class="shot__frame shot__frame--cover"><span class="cover-mark">AURUM<em>MOTORS</em></span></div>
+              <div class="shot__copy">
+                <p class="shot__desc">Luxury car showroom with a protected admin dashboard, dynamic vehicle pages and MySQL-backed enquiries.</p>
+                <div class="shot__links mono"><a href="https://github.com/s2178810-creator/Aurum-Motors" target="_blank" rel="noopener" data-cursor="link">code ↗</a></div>
+                <span class="shot__note mono">Showroom site</span>
+              </div>
+            </div>
+            <dl class="shot__specs mono">
+              <div><dt>type</dt><dd>luxury car showroom</dd></div>
+              <div><dt>built with</dt><dd>PHP · MySQL · Bootstrap 5</dd></div>
+              <div><dt>status</dt><dd>code</dd></div>
+              <div><dt>index</dt><dd>04 of 05</dd></div>
+            </dl>
+            <div class="shot__side mono">
+              <span>luxury car showroom</span>
+              <span>04 / 05</span>
+            </div>
+          </div>
+          <div class="shot__foot mono">
+            <span>next — LUNA'S KITCHEN</span>
+            <span class="shot__footmid">scroll for the next build ↓</span>
+            <span>04 / 05</span>
+          </div>
+          <span class="tick tick--tl"></span><span class="tick tick--tr"></span><span class="tick tick--bl"></span><span class="tick tick--br"></span>
+        </div>
+      </article>
+      <article class="shot" data-shot>
+        <div class="shot__inner wrap">
+          <div class="shot__bar mono">
+            <span class="shot__idx">05 / 05</span>
+            <span class="shot__name">LUNA'S KITCHEN</span>
+            <span class="shot__stack">HTML5 · CSS3 · Bootstrap 5</span>
+            <span class="shot__status"><i class="dot"></i>live</span>
+          </div>
+          <div class="shot__grid">
+            <div class="shot__num">05.</div>
+            <div class="shot__main">
+              <div class="shot__frame"><img src="assets/lunas.png" alt="Luna's Kitchen restaurant site" /></div>
+              <div class="shot__copy">
+                <p class="shot__desc">Four-page responsive restaurant website with a menu of 23 dishes across 7 categories, deployed on GitHub Pages.</p>
+                <div class="shot__links mono"><a href="https://s2178810-creator.github.io/Lunas-Kitchen/" target="_blank" rel="noopener" data-cursor="link">live site ↗</a><a href="https://github.com/s2178810-creator/Lunas-Kitchen" target="_blank" rel="noopener" data-cursor="link">code ↗</a></div>
+                <span class="shot__note mono">Restaurant site</span>
+              </div>
+            </div>
+            <dl class="shot__specs mono">
+              <div><dt>type</dt><dd>restaurant site</dd></div>
+              <div><dt>built with</dt><dd>HTML5 · CSS3 · Bootstrap 5</dd></div>
+              <div><dt>status</dt><dd>live</dd></div>
+              <div><dt>index</dt><dd>05 of 05</dd></div>
+            </dl>
+            <div class="shot__side mono">
+              <span>restaurant site</span>
+              <span>05 / 05</span>
+            </div>
+          </div>
+          <div class="shot__foot mono">
+            <span>next — MONGEZ</span>
+            <span class="shot__footmid">scroll for the next build ↓</span>
+            <span>05 / 05</span>
+          </div>
+          <span class="tick tick--tl"></span><span class="tick tick--tr"></span><span class="tick tick--bl"></span><span class="tick tick--br"></span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ NUMBERS ============ -->
+  <section class="numbers" id="numbers">
+    <div class="wrap">
+      <div class="numbers__top">
+        <span class="mono numbers__tag"><i class="dot"></i> the record</span>
+        <span class="mono numbers__meta">counted from the live builds · december 2026</span>
+      </div>
+      <div class="numbers__grid">
+        <div class="num" data-reveal><b data-count="5">0</b><span class="mono">projects built</span><em class="num__note">five interfaces, five schemas, five deploys</em></div>
+        <div class="num" data-reveal><b data-count="24">0</b><span class="mono">services in MONGEZ</span><em class="num__note">each one bookable in six steps</em></div>
+        <div class="num" data-reveal><b data-count="17">0</b><span class="mono">tables in Bayan</span><em class="num__note">stock, orders, transfers, invoices</em></div>
+        <div class="num" data-reveal><b data-count="22">0</b><span class="mono">pages in Bayan</span><em class="num__note">three roles, one shared layout</em></div>
+        <div class="num" data-reveal><b data-count="3">0</b><span class="mono">live sites</span><em class="num__note">mongez, bayan, luna's kitchen</em></div>
+      </div>
+      <div class="numbers__foot">
+        <span class="mono">not estimates</span>
+        <span class="numbers__rule" aria-hidden="true"></span>
+        <span class="mono">every number comes from a file I wrote</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 03 STACK ============ -->
+  <section class="chapter gather sec" id="stack">
+    <div class="gather__pin">
+      <div class="wrap">
+      <header class="sec__head" data-reveal>
+        <div class="sec__left">
+          <span class="mono sec__num">03</span>
+          <span class="mono sec__label">my stack</span>
+        </div>
+        <h2 class="display sec__title">STACK<span class="slash">/</span></h2>
+        <div class="sec__right mono">24 tools · one pipeline</div>
+      </header>
+      <div class="sec__rule" data-reveal><i></i></div>
+      </div>
+      <div class="wrap gather__wrap">
+        <div class="gather__legend mono">
+          <span>language</span><span>framework</span><span>data</span><span>motion</span>
+          <span>auth</span><span>tools</span><span>themes</span><span>gis</span>
+        </div>
+        <div class="gather__grid" id="gatherGrid">
+          <span class="tile">HTML5</span>
+          <span class="tile">CSS3</span>
+          <span class="tile">JavaScript</span>
+          <span class="tile">TypeScript</span>
+          <span class="tile">React</span>
+          <span class="tile">Tailwind</span>
+          <span class="tile">Three.js</span>
+          <span class="tile">Bootstrap 5</span>
+          <span class="tile">PHP</span>
+          <span class="tile">MySQL</span>
+          <span class="tile">PDO</span>
+          <span class="tile">Node.js</span>
+          <span class="tile">Firebase</span>
+          <span class="tile">Gemini API</span>
+          <span class="tile">Google OAuth</span>
+          <span class="tile">reCAPTCHA</span>
+          <span class="tile">Git</span>
+          <span class="tile">RTL / LTR</span>
+          <span class="tile">GIS</span>
+          <span class="tile">GitHub Pages</span>
+          <span class="tile">Responsive</span>
+          <span class="tile">Dark mode</span>
+          <span class="tile">Bilingual</span>
+          <span class="tile">REST</span>
+        </div>
+      </div>
+      <p class="gather__note mono" id="gatherNote">schema first, then the pages that read and write it</p>
+    </div>
+  </section>
+
+  <!-- ============ 04 THE ROAD ============ -->
+  <section class="chapter journey sec" id="road">
+    <div class="journey__pin">
+      <div class="wrap">
+      <header class="sec__head" data-reveal>
+        <div class="sec__left">
+          <span class="mono sec__num">04</span>
+          <span class="mono sec__label">the road</span>
+        </div>
+        <h2 class="display sec__title">ROAD<span class="slash">/</span></h2>
+        <div class="sec__right mono">06 stops · still moving</div>
+      </header>
+      <div class="sec__rule" data-reveal><i></i></div>
+      </div>
+      <div class="track" id="track">
+        <article class="jcard jcard--now">
+          <div class="jcard__top mono"><span>01</span><span class="mono jcard__flag">now</span></div>
+          <span class="mono jcard__when">expected 2027</span>
+          <h3>Bachelor of Arts and Education, Geography (GIS)</h3>
+          <p>Faculty of Education, Benha University — fourth-year student. Coursework covers geography and geographic information systems.</p>
+        </article>
+        <article class="jcard">
+          <div class="jcard__top mono"><span>02</span></div>
+          <span class="mono jcard__when">2026</span>
+          <h3>Full Stack Web Development using PHP</h3>
+          <p>NTI Creativa, National Telecommunication Institute. HTML, CSS, JavaScript, PHP, Bootstrap and SQL, with freelancing training and coaching in progress. Graduation project: MONGEZ.</p>
+        </article>
+        <article class="jcard">
+          <div class="jcard__top mono"><span>03</span></div>
+          <span class="mono jcard__when">2026 / 27</span>
+          <h3>GDGoC Benha — Back-End Track</h3>
+          <p>Google Developer Groups on Campus: the campus group's back-end sessions.</p>
+        </article>
+        <article class="jcard">
+          <div class="jcard__top mono"><span>04</span></div>
+          <span class="mono jcard__when">in progress</span>
+          <h3>BDIF Fully Funded Scholarship</h3>
+          <p>BHN Academy Germany, with DataCamp and Google. A fully funded data and AI scholarship, working through the DataCamp track.</p>
+        </article>
+        <article class="jcard">
+          <div class="jcard__top mono"><span>05</span></div>
+          <span class="mono jcard__when">aug 2026</span>
+          <h3>HCIA-Cloud Computing V5.5</h3>
+          <p>Course completion, Huawei ICT Academy.</p>
+        </article>
+        <article class="jcard">
+          <div class="jcard__top mono"><span>06</span></div>
+          <span class="mono jcard__when">2026</span>
+          <h3>Beginner AI Course</h3>
+          <p>Egypt Digital Ambassadors. Foundations of artificial intelligence, applied in the NOVA project.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECT LIST ============ -->
+  <section class="chapter plist-sec sec" id="plist">
+    <div class="wrap">
+      <header class="sec__head" data-reveal>
+        <div class="sec__left">
+          <span class="mono sec__num">05</span>
+          <span class="mono sec__label">the list</span>
+        </div>
+        <h2 class="display sec__title">ALL PROJECTS<span class="slash">/</span></h2>
+        <div class="sec__right mono">05 entries · 2026</div>
+      </header>
+      <div class="sec__rule" data-reveal><i></i></div>
+      <ul class="plist">
+        <li data-reveal><a href="https://mongez.42web.io" target="_blank" rel="noopener" data-cursor="link" data-img="assets/mongez.png">
+          <span class="mono plist__n">01</span><b>MONGEZ</b>
+          <span class="plist__d">home maintenance booking platform</span><span class="mono plist__s">PHP · MySQL · PDO · Bootstrap 5</span><i>↗</i></a></li>
+        <li data-reveal><a href="https://bayan.42web.io" target="_blank" rel="noopener" data-cursor="link" data-img="assets/bayan.png">
+          <span class="mono plist__n">02</span><b>BAYAN</b>
+          <span class="plist__d">supply-chain workspace</span><span class="mono plist__s">PHP 8 · MySQL · PDO · Google OAuth</span><i>↗</i></a></li>
+        <li data-reveal><a href="https://nova-studio-6373.ai.studio" target="_blank" rel="noopener" data-cursor="link" data-img="assets/nova.png">
+          <span class="mono plist__n">03</span><b>NOVA</b>
+          <span class="plist__d">AI productivity platform</span><span class="mono plist__s">React · TypeScript · Node.js · Gemini API · Three.js · Firebase</span><i>↗</i></a></li>
+        <li data-reveal><a href="https://github.com/s2178810-creator/Aurum-Motors" target="_blank" rel="noopener" data-cursor="link" data-img="">
+          <span class="mono plist__n">04</span><b>AURUM MOTORS</b>
+          <span class="plist__d">luxury car showroom</span><span class="mono plist__s">PHP · MySQL · Bootstrap 5</span><i>↗</i></a></li>
+        <li data-reveal><a href="https://s2178810-creator.github.io/Lunas-Kitchen/" target="_blank" rel="noopener" data-cursor="link" data-img="assets/lunas.png">
+          <span class="mono plist__n">05</span><b>LUNA'S KITCHEN</b>
+          <span class="plist__d">restaurant site</span><span class="mono plist__s">HTML5 · CSS3 · Bootstrap 5</span><i>↗</i></a></li>
+      </ul>
+      <div class="plist__peek" id="plistPeek" aria-hidden="true"><img alt="" /></div>
+    </div>
+  </section>
+
+  <!-- ============ 06 CONTACT ============ -->
+  <section class="chapter contact sec" id="contact">
+    <div class="wrap">
+      <header class="sec__head" data-reveal>
+        <div class="sec__left">
+          <span class="mono sec__num">06</span>
+          <span class="mono sec__label">get in touch</span>
+        </div>
+        <h2 class="display sec__title">CONTACT<span class="slash">/</span></h2>
+        <div class="sec__right mono">replies within a day</div>
+      </header>
+      <div class="sec__rule" data-reveal><i></i></div>
+      <div class="contact__grid">
+        <div class="contact__left">
+          <h2 class="display contact__title" data-reveal>LET'S TALK ABOUT<br /><span class="grad">YOUR IDEA.</span></h2>
+          <dl class="contact__facts" data-reveal>
+            <div><dt class="mono">email</dt><dd><a href="mailto:samaressamelsayed@gmail.com" data-cursor="link">samaressamelsayed@gmail.com</a></dd></div>
+            <div><dt class="mono">phone</dt><dd><a href="tel:+201200247293" data-cursor="link">0120 024 7293</a></dd></div>
+            <div><dt class="mono">github</dt><dd><a href="https://github.com/s2178810-creator" target="_blank" rel="noopener" data-cursor="link">s2178810-creator</a></dd></div>
+            <div><dt class="mono">linkedin</dt><dd><a href="https://linkedin.com/in/samar-essam-543b52421" target="_blank" rel="noopener" data-cursor="link">samar-essam</a></dd></div>
+            <div><dt class="mono">based</dt><dd>Benha, Egypt — remote friendly</dd></div>
+          </dl>
+        </div>
+        <form class="cform" id="cform" data-reveal>
+          <div class="cform__top mono"><span>project enquiry</span><span>01 / 01</span></div>
+          <label><span class="mono">name</span><input type="text" name="name" placeholder="your name" /></label>
+          <label><span class="mono">email</span><input type="email" name="email" placeholder="you@example.com" /></label>
+          <label><span class="mono">the idea</span><textarea name="message" rows="3" placeholder="what are we building?"></textarea></label>
+          <button class="btn btn--primary" type="submit" data-magnetic data-cursor="link">
+            <span>Send it</span><i class="btn__arrow">→</i>
+          </button>
+          <p class="cform__note mono">opens your mail app with the message ready</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLOSING ============ -->
+  <section class="closing" id="closing">
+    <div class="closing__glow" aria-hidden="true"></div>
+    <div class="wrap closing__inner">
+      <div class="closing__top mono"><span>07 — end of page</span><span>start of the work</span></div>
+      <h2 class="closing__big">LET'S BUILD<br />THE FUTURE<span class="grad">.</span></h2>
+      <div class="closing__row">
+        <a class="btn btn--primary btn--big" href="mailto:samaressamelsayed@gmail.com" data-magnetic data-cursor="link">
+          <span>samaressamelsayed@gmail.com</span><i class="btn__arrow">→</i>
+        </a>
+        <p class="closing__note mono">built by hand — html, css, three.js, gsap<br />no template, no builder</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="wrap foot__inner mono">
+      <span>© 2026 Samar Essam Elsayed</span>
+      <span>benha, egypt · 30.4667° n 31.1837° e</span>
+      <span><a href="#top" data-cursor="link">back to top ↑</a></span>
+    </div>
+  </footer>
+
+</main>
+
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
