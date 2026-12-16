@@ -659,3 +659,28 @@ initScroll();
   tickClock();
   setInterval(tickClock, 1000);
 })();
+
+/* project card clips: fetch and play only when the card is near the viewport */
+(function () {
+  var vids = Array.prototype.slice.call(document.querySelectorAll('video.shot__vid'));
+  if (!vids.length) return;
+  var reduce = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+  function play(v) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+  function load(v) {
+    if (v.dataset.loaded === '1') { play(v); return; }
+    v.dataset.loaded = '1';
+    var sources = v.querySelectorAll('source[data-src]');
+    for (var i = 0; i < sources.length; i++) sources[i].src = sources[i].getAttribute('data-src');
+    v.load(); play(v);
+  }
+  if (reduce && reduce.matches) return;
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      var v = e.target;
+      if (e.isIntersecting) load(v);
+      else if (v.dataset.loaded === '1') v.pause();
+    });
+  }, { rootMargin: '250px 0px', threshold: 0.01 });
+  vids.forEach(function (v) { io.observe(v); });
+})();
